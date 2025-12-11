@@ -16,6 +16,8 @@ except ImportError:
 
 try:
   from plyer import notification
+import utils.transport
+import utils.session
   PLYER_AVAILABLE = True
 except ImportError:
   # print("Plyer library not found. Notifications will not work.")
